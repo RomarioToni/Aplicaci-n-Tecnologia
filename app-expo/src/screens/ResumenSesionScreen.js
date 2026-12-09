@@ -100,7 +100,7 @@ const estilos = StyleSheet.create({
     flex: 1,
     paddingVertical: 8,
   },
-  caritaActiva: { backgroundColor: '#0F2A1C', borderColor: colores.acento },
+  caritaActiva: { backgroundColor: '#2A0F12', borderColor: colores.acento },
   emoji: { fontSize: 28 },
   caritaTexto: { color: colores.textoSuave, fontSize: 11, marginTop: 2 },
   sensacion: { flexDirection: 'row', gap: 6 },

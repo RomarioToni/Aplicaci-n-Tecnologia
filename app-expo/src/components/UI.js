@@ -122,7 +122,7 @@ const estilos = StyleSheet.create({
     paddingHorizontal: 16,
     paddingVertical: 12,
   },
-  opcionActiva: { borderColor: colores.acento, backgroundColor: '#0F2A1C' },
+  opcionActiva: { borderColor: colores.acento, backgroundColor: '#2A0F12' },
   opcionEmoji: { fontSize: 24 },
   opcionTexto: { color: colores.texto, flex: 1, fontSize: 16 },
   tarjeta: {

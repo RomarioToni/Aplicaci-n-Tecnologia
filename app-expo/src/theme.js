@@ -4,8 +4,8 @@ export const colores = {
   borde: '#24324D',
   texto: '#F1F5F9',
   textoSuave: '#94A3B8',
-  acento: '#22C55E',
-  acentoTexto: '#04210F',
-  error: '#F87171',
-  ok: '#4ADE80',
+  acento: '#EF4444',
+  acentoTexto: '#FFFFFF',
+  error: '#FBBF24',
+  ok: '#F87171',
 };

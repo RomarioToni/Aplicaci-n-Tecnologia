@@ -41,8 +41,8 @@ export default function Figura({ pose, activa = true, tamano = 220, velocidad = 
   return (
     <Svg width={tamano} height={tamano} viewBox="0 0 100 100" accessibilityLabel={`Animación del ejercicio ${pose}`}>
       <Line x1="0" y1={SUELO_Y} x2="100" y2={SUELO_Y} stroke={colores.borde} strokeWidth="1" />
-      <Polyline points={puntos([j.neck, j.eB, j.hB])} stroke="#16813f" opacity={0.9} {...trazo} />
-      <Polyline points={puntos([j.hip, j.kB, j.fB])} stroke="#16813f" opacity={0.9} {...trazo} />
+      <Polyline points={puntos([j.neck, j.eB, j.hB])} stroke="#B91C1C" opacity={0.9} {...trazo} />
+      <Polyline points={puntos([j.hip, j.kB, j.fB])} stroke="#B91C1C" opacity={0.9} {...trazo} />
       <Polyline points={puntos([j.hip, j.neck])} stroke={colores.acento} {...trazo} />
       <Polyline points={puntos([j.neck, j.eF, j.hF])} stroke={colores.ok} {...trazo} />
       <Polyline points={puntos([j.hip, j.kF, j.fF])} stroke={colores.ok} {...trazo} />
