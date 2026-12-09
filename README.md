@@ -31,7 +31,10 @@ supabase/migrations/                        Tablas, seguridad (RLS) y catálogo 
 ### 1. Base de datos (Supabase)
 Las migraciones de `supabase/migrations/` ya están aplicadas en el proyecto **Aplicación Tecnologia**. Si creas otro proyecto, ejecuta los archivos `.sql` por orden en el **SQL Editor**.
 
-### 2. Crear la app Expo (una sola vez)
+### 2. Crear la app Expo (solo si quieres probarla en local)
+
+Para publicar en Cloudflare **no hace falta**: `scripts/construir-web.sh` instala Expo y las dependencias en cada build. Los pasos siguientes son solo para trabajar en tu ordenador.
+
 Desde la raíz del repositorio:
 
 ```bash
@@ -63,17 +66,17 @@ Al registrarte, la base de datos crea tu fila en `usuario` automáticamente. Si 
 
 Cada vez que se sube un cambio a la rama `main`, Cloudflare vuelve a construir y publica la web sola (1-2 minutos).
 
-**Opción recomendada: Workers (Static Assets).** En **Workers & Pages > Create > Import a repository**, elige este repositorio y usa:
+**Opción recomendada: Workers (Static Assets).** El nombre del Worker en Cloudflare debe ser `entrena-en-casa`, igual que en `wrangler.jsonc`. En **Workers & Pages > Create > Import a repository**, elige este repositorio y usa:
 
 | Ajuste | Valor |
 | --- | --- |
 | Root directory | `app-expo` |
-| Build command | `npx expo export --platform web` |
+| Build command | `bash scripts/construir-web.sh` |
 | Deploy command | `npx wrangler deploy` |
 
-**Alternativa: Pages.** En **Workers & Pages > Create > Pages > Connect to Git**: Root directory `app-expo`, Build command `npx expo export --platform web`, Build output directory `dist`.
+**Alternativa: Pages.** En **Workers & Pages > Create > Pages > Connect to Git**: Root directory `app-expo`, Build command `bash scripts/construir-web.sh`, Build output directory `dist`.
 
-En **Variables** (build) añade `EXPO_PUBLIC_SUPABASE_URL` y `EXPO_PUBLIC_SUPABASE_ANON_KEY` con los valores del `.env` y `NODE_VERSION` = `22`. Sin ellas la web publicada no puede conectarse a Supabase.
+En **Variables** (build) añade `EXPO_PUBLIC_SUPABASE_URL` y `EXPO_PUBLIC_SUPABASE_ANON_KEY` con los valores del `.env` (Node ya viene en una versión válida). Sin ellas la web publicada no puede conectarse a Supabase.
 
 En **Supabase > Authentication > URL Configuration** pon la dirección publicada como *Site URL* y añádela a *Redirect URLs*. Para la demo, en **Sign In / Providers > Email** conviene desactivar *Confirm email* y así el registro entra directamente.
 

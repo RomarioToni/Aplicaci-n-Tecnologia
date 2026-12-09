@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Entrena en casa",
+    "slug": "entrena-en-casa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}
