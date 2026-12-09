@@ -183,7 +183,7 @@ export async function cargarPlanActual(usuarioId) {
       )
       .eq('usuario_id', usuarioId)
       .order('fecha_inicio', { ascending: false })
-      .order('id', { ascending: false })
+      .order('creado_en', { ascending: false })
       .limit(1)
       .maybeSingle()
   );
