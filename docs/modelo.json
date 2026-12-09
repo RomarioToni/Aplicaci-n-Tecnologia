@@ -1,0 +1,362 @@
+{
+  "entidades": [
+    {
+      "id": "emwagzsfrpc8",
+      "nombre": "USUARIO",
+      "atributos": [
+        "Nombre",
+        "Correo",
+        "Fecha Nacimiento",
+        "Género (opcional)",
+        "Fecha registro",
+        "Nivel",
+        "ID Test Preguntas"
+      ],
+      "clave": [
+        "Correo"
+      ],
+      "foranea": [
+        "ID Test Preguntas"
+      ],
+      "x": 142,
+      "y": 50
+    },
+    {
+      "id": "emwagzsk3wos",
+      "nombre": "PLAN SEMANAL",
+      "atributos": [
+        "Correo",
+        "Fecha  inicio",
+        "Fecha final",
+        "Hora",
+        "Camino/Enfoque",
+        "Id Plan Semanal"
+      ],
+      "clave": [
+        "Id Plan Semanal"
+      ],
+      "foranea": [
+        "Correo"
+      ],
+      "x": 613,
+      "y": 50
+    },
+    {
+      "id": "emwagzsoo7v2",
+      "nombre": "SESIÓN",
+      "atributos": [
+        "Objetivo",
+        "Duración",
+        "Hora",
+        "Fecha  inicio",
+        "Fecha Final",
+        "Id Sesión",
+        "ID Plan Semanal"
+      ],
+      "clave": [
+        "Id Sesión"
+      ],
+      "foranea": [
+        "ID Plan Semanal"
+      ],
+      "x": 958,
+      "y": 74
+    },
+    {
+      "id": "emwagzst29gm",
+      "nombre": "TAREAS",
+      "atributos": [
+        "Series",
+        "Repeticiones",
+        "Nivel de Dificultad",
+        "Descanso",
+        "Nombre Ejercicio",
+        "ID Ejercicio",
+        "ID Sesión",
+        "ID Tarea"
+      ],
+      "clave": [
+        "ID Tarea"
+      ],
+      "foranea": [
+        "ID Ejercicio",
+        "ID Sesión"
+      ],
+      "x": 1356,
+      "y": 50
+    },
+    {
+      "id": "emwagzsxfe67",
+      "nombre": "TEST CONDICIÓN FÍSICA",
+      "atributos": [
+        "Puntuación",
+        "Fecha",
+        "Resultado",
+        "Estado",
+        "Id de Test Condición Física",
+        "CORREO"
+      ],
+      "clave": [
+        "Id de Test Condición Física"
+      ],
+      "foranea": [
+        "CORREO"
+      ],
+      "x": 869,
+      "y": 336
+    },
+    {
+      "id": "emwagzt3f5ex",
+      "nombre": "CAMINO ENFOQUE",
+      "atributos": [
+        "Nivel",
+        "Fecha Inicio",
+        "Fecha Final",
+        "Id Camino Enfoque",
+        "Correo"
+      ],
+      "clave": [
+        "Id Camino Enfoque"
+      ],
+      "foranea": [
+        "Correo"
+      ],
+      "x": 190,
+      "y": 706
+    },
+    {
+      "id": "emwah2ui5mgl",
+      "nombre": "EJERCICIO",
+      "atributos": [
+        "Nombre Ejercicio",
+        "Enlace a Video",
+        "Zona Corporal",
+        "Explicación",
+        "consejos",
+        "Material",
+        "ID Ejercicio"
+      ],
+      "clave": [
+        "ID Ejercicio"
+      ],
+      "foranea": [],
+      "x": 1740,
+      "y": 57
+    },
+    {
+      "id": "emwah6euonxi",
+      "nombre": "TEST PREGUNTAS",
+      "atributos": [
+        "ID Test Preguntas",
+        "Pregunta 1 ( Con que frecuencia haces Deporte )",
+        "Respuesta 1 ( 1,2,3,4, Toda la semana)",
+        "Pregunta 2 (",
+        "Respuesta 2",
+        "Pregunta 3",
+        "Respuesta 3",
+        "Pregunta 4",
+        "Respuesta 4",
+        "Pregunta 5",
+        "Respuesta 5",
+        "CORREO"
+      ],
+      "clave": [
+        "ID Test Preguntas"
+      ],
+      "foranea": [
+        "CORREO"
+      ],
+      "x": 604,
+      "y": 568
+    },
+    {
+      "id": "emwaheu4jz3k",
+      "nombre": "EJERCICIOS TEST",
+      "atributos": [
+        "ID Ejercicio",
+        "Puntuación",
+        "Observaciones",
+        "Tiempo",
+        "Id de Test Condición Física"
+      ],
+      "clave": [
+        "ID Ejercicio"
+      ],
+      "foranea": [
+        "Id de Test Condición Física"
+      ],
+      "x": 1448,
+      "y": 338
+    }
+  ],
+  "correspondencias": [
+    {
+      "id": "rmwah7bj3f0t",
+      "nombre": "tiene",
+      "atributos": [],
+      "clave": [],
+      "foranea": [],
+      "x": 418,
+      "y": 50,
+      "conexiones": [
+        {
+          "entidad": "emwagzsfrpc8",
+          "cardinalidad": "1",
+          "obligatoria": true
+        },
+        {
+          "entidad": "emwagzsk3wos",
+          "cardinalidad": "N",
+          "obligatoria": true
+        }
+      ]
+    },
+    {
+      "id": "rmwah7c1fqk0",
+      "nombre": "contiene",
+      "atributos": [],
+      "clave": [],
+      "foranea": [],
+      "x": 789,
+      "y": 51,
+      "conexiones": [
+        {
+          "entidad": "emwagzsk3wos",
+          "cardinalidad": "1",
+          "obligatoria": true
+        },
+        {
+          "entidad": "emwagzsoo7v2",
+          "cardinalidad": "N",
+          "obligatoria": true
+        }
+      ]
+    },
+    {
+      "id": "rmwah7chcct6",
+      "nombre": "realiza/evalua",
+      "atributos": [],
+      "clave": [],
+      "foranea": [],
+      "x": 442,
+      "y": 338,
+      "conexiones": [
+        {
+          "entidad": "emwagzsfrpc8",
+          "cardinalidad": "1",
+          "obligatoria": true
+        },
+        {
+          "entidad": "emwagzsxfe67",
+          "cardinalidad": "N",
+          "obligatoria": true
+        }
+      ]
+    },
+    {
+      "id": "rmwah7clqjf2",
+      "nombre": "usa",
+      "atributos": [],
+      "clave": [],
+      "foranea": [],
+      "x": 1538,
+      "y": 53,
+      "conexiones": [
+        {
+          "entidad": "emwagzst29gm",
+          "cardinalidad": "N",
+          "obligatoria": true
+        },
+        {
+          "entidad": "emwah2ui5mgl",
+          "cardinalidad": "1",
+          "obligatoria": true
+        }
+      ]
+    },
+    {
+      "id": "rmwah7crtu42",
+      "nombre": "tiene",
+      "atributos": [],
+      "clave": [],
+      "foranea": [],
+      "x": 1157,
+      "y": 56,
+      "conexiones": [
+        {
+          "entidad": "emwagzsoo7v2",
+          "cardinalidad": "1",
+          "obligatoria": true
+        },
+        {
+          "entidad": "emwagzst29gm",
+          "cardinalidad": "N",
+          "obligatoria": true
+        }
+      ]
+    },
+    {
+      "id": "rmwahfca53m9",
+      "nombre": "tiene",
+      "atributos": [],
+      "clave": [],
+      "foranea": [],
+      "x": 1185,
+      "y": 337,
+      "conexiones": [
+        {
+          "entidad": "emwagzsxfe67",
+          "cardinalidad": "1",
+          "obligatoria": true
+        },
+        {
+          "entidad": "emwaheu4jz3k",
+          "cardinalidad": "N",
+          "obligatoria": true
+        }
+      ]
+    },
+    {
+      "id": "rmwail5k9k2a",
+      "nombre": "tiene",
+      "atributos": [],
+      "clave": [],
+      "foranea": [],
+      "x": 99,
+      "y": 529,
+      "conexiones": [
+        {
+          "entidad": "emwagzsfrpc8",
+          "cardinalidad": "1",
+          "obligatoria": true
+        },
+        {
+          "entidad": "emwagzt3f5ex",
+          "cardinalidad": "N",
+          "obligatoria": true
+        }
+      ]
+    },
+    {
+      "id": "rmwajccmnn04",
+      "nombre": "realiza",
+      "atributos": [],
+      "clave": [],
+      "foranea": [],
+      "x": 378,
+      "y": 555,
+      "conexiones": [
+        {
+          "entidad": "emwagzsfrpc8",
+          "cardinalidad": "1",
+          "obligatoria": true
+        },
+        {
+          "entidad": "emwah6euonxi",
+          "cardinalidad": "N",
+          "obligatoria": true
+        }
+      ]
+    }
+  ]
+}

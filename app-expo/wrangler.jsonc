@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers con Static Assets: sirve la web exportada por Expo (carpeta dist).
+  // Build command: npx expo export --platform web   |   Deploy command: npx wrangler deploy
+  "name": "entrena-en-casa",
+  "compatibility_date": "2026-12-09",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
